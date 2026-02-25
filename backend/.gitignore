@@ -1,6 +1,0 @@
-__pycache__/
-*.pyc
-.env
-venv/
-firebase_key.json
-26.0.1
